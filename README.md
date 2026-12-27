@@ -24,6 +24,6 @@ A CEO who gets things done *and* your bestfriend who talks in Hinglish. A full-s
 
 
 ### 💻 DSA Solutions
-A collection of **100+ LeetCode solutions** in C++, organized by interview patterns and optimized approaches.
+A collection of **200+ LeetCode solutions** in C++, organized by interview patterns and optimized approaches.
 
 **Topics:** `Two Pointers` · `Sliding Window` · `Binary Search` · `Linked Lists` · `Trees` · `Graphs` · `Heaps` · `Dynamic Programming`
